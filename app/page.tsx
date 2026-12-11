@@ -116,7 +116,7 @@ const paperCatalog: Paper[] = [
     links: [
       {
         label: "latest version here",
-        href: "./files/Banking_under_Conflict.pdf",
+        href: "./files/Banking_under_Conflict_JMP.pdf",
       },
       {
         label: "Appendix",
