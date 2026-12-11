@@ -152,19 +152,23 @@ const paperCatalog: Paper[] = [
         develop a model in which a bank jointly chooses the ethnicity of its branch
         manager and how much lending authority to delegate. Managers who share
         local borrowers&apos; ethnicity acquire better information about them but
-        are also more prone to favor them at the bank&apos;s expense. Conflict
-        changes the relative importance of these two frictions, shaping both
-        optimal managerial appointments and delegation. We test the model using a
-        new panel of 979 Ethiopian bank branches surveyed before and after the
-        onset of the 2020 civil war, exploiting variation in banks&apos; exposure
-        to ethnic conflict across their branch networks as a source of plausibly
-        exogenous variation. Where the bank&apos;s and city&apos;s ethnicities differ,
-        a one-standard-deviation increase in exposure raises the probability of
-        appointing a manager sharing the city&apos;s predominant ethnicity by 6.7
-        percentage points, or 36 percent, while reducing delegated lending
-        authority. Conflict-exposed branches are also more likely to be staffed
-        by experienced insiders reassigned within the bank. We use an LLM-based
-        CEO vignette exercise to further examine the underlying mechanisms.
+        are also more prone to favor them at the bank&apos;s expense. Using a
+        novel panel of 984 Ethiopian bank branches, we exploit the outbreak of
+        civil war between our two survey waves and banks&apos; differential
+        exposure to ethnic conflict through their branch networks as a source of
+        plausibly exogenous variation in the salience of ethnic divisions. We
+        find that banks more exposed to conflict rely more on managers who share
+        the city&apos;s predominant ethnicity while simultaneously restricting
+        their delegated lending authority. Consistent with increased favoritism,
+        greater exposure to conflict is associated with lower interest rates and
+        higher default rates among these managers relative to other managers.
+        Our structural estimates suggest that, through the lending channel
+        alone, conflict would induce banks to appoint fewer city-coethnic
+        managers. Their increased share instead reflects a rise in their
+        relative non-lending value. We corroborate our findings using variation
+        in conflict exposure linked to the migration of Ethiopian Jews and
+        explore the underlying mechanisms through a vignette experiment with
+        LLM-generated synthetic CEOs.
       </>
     ),
     appendix: false,
