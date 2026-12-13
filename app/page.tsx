@@ -165,7 +165,7 @@ const paperCatalog: Paper[] = [
         Our structural estimates suggest that, through the lending channel
         alone, conflict would induce banks to appoint fewer city-coethnic
         managers. Their increased share instead reflects a rise in their
-        relative non-lending value. We corroborate our findings using variation
+        relative personnel value. We corroborate our findings using variation
         in conflict exposure linked to the migration of Ethiopian Jews and
         explore the underlying mechanisms through a vignette experiment with
         LLM-generated synthetic CEOs.
